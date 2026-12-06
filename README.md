@@ -4,7 +4,25 @@
   <img src="mascot/readme-hero.png" alt="獬豸 · unijoint 吉祥物" width="640">
 </p>
 
-万能契约协议（unijoint）开源发布线的官方仓库。当前处于发布前素材归档阶段，正式代码与规范将陆续入库。
+万能契约协议（unijoint）开源发布线的官方仓库。命令行工具已入库，正式规范将陆续入库。
+
+## 快速开始
+
+把任意 GitHub 仓库收编为经过验证的模块，三步过门：
+
+```bash
+# 1. 安装（PyPI 上架前从源码安装）
+pip install git+https://github.com/tanbopiao/unijoint.git#subdirectory=cli
+
+# 2. 收编一个仓库（本地路径或 GitHub 地址均可）
+unijoint adopt https://github.com/tanbopiao/wengcheng-sandbox
+
+# 3. 过验证门（测试＋冒烟探针，通过后指纹留档）
+unijoint verify wengcheng-sandbox
+
+# 4. 受限调用（时限/内存限额＋默认禁网，只放行结构化结果）
+unijoint run wengcheng-sandbox "print(6*7)"
+```
 
 ## 吉祥物：獬豸
 
