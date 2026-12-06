@@ -14,6 +14,7 @@
 | `mascot/clay-i2i-derivative-1.png` | 衍生稿一：站立挥手正面 |
 | `mascot/clay-i2i-wave-final.png` | 衍生稿二：木栅栏后挥手 |
 | `mascot/clay-i2i-guard-final.png` | 衍生稿三：木栅栏后举手守门 |
+| `mascot/clay-stickers-i2i-final.png` | 衍生稿四：表情包九宫格（九种表情） |
 
 所有图像均为 AI 生成素材，以基准图为关键帧经图生图（Qwen-Image-Edit）演化，形象一致性经人工目检确认。
 
