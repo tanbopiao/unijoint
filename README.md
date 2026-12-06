@@ -18,6 +18,18 @@
 
 所有图像均为 AI 生成素材，以基准图为关键帧经图生图（Qwen-Image-Edit）演化，形象一致性经人工目检确认。
 
+## 模块库
+
+首批三个试点模块已按适配器工厂流程（起草→沙箱试跑→人工把关→入列）登记，版本钉死，许可证逐仓核对：
+
+| 模块 | 类型 | 来源仓库 | 钉死提交 | 许可证 |
+| --- | --- | --- | --- | --- |
+| awesome-agent-memory | 知识型 | Awesome-Agent-Memory | `d6ba0a23a4e6` | Apache-2.0 |
+| kunlun-3d-glb | 数据型 | kunlun-3d-glb | `92d52ca6f9c5` | MIT |
+| wengcheng-sandbox | 工具型 | wengcheng-sandbox | `c0ff5ee49fc1` | MIT |
+
+机器可读清单见 [`registry/modules.json`](registry/modules.json)；每个模块的调用契约与验证门记录在对应适配器文件中。
+
 ## 说明
 
 - 形象基准一经锁定，后续衍生只变化姿势、表情、场景与构图，不改动体型比例、配色、五官与独角形状。

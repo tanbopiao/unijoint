@@ -1,0 +1,40 @@
+{
+  "schema": "unijoint-registry/v0.1",
+  "updated": "2026-12-06",
+  "note": "万能契约协议模块库。每个模块版本钉死，升级视为新版本重新过门。许可证逐仓核对后入列。",
+  "modules": [
+    {
+      "module": "awesome-agent-memory",
+      "type": "knowledge",
+      "source": "https://github.com/tanbopiao/Awesome-Agent-Memory",
+      "pinned_commit": "d6ba0a23a4e6",
+      "license": "Apache-2.0",
+      "capability": "智能体记忆领域策展地图：系统、基准、教程、综述、论文（开源可复现优先排序）",
+      "entry": "README.md 结构化索引（章节锚点＋表格条目）",
+      "gate": "章节锚点完整性＋条目计数；2026-12-06 冒烟 71 章节解析成功",
+      "adapter": "adapters/awesome-agent-memory/module.yaml"
+    },
+    {
+      "module": "kunlun-3d-glb",
+      "type": "data",
+      "source": "https://github.com/tanbopiao/kunlun-3d-glb",
+      "pinned_commit": "92d52ca6f9c5",
+      "license": "MIT",
+      "capability": "GLB 容器内核：验匣、造册、分卷提取、重封装、SHA-256 摘要（不合制输入一律拒收）",
+      "entry": "kunlun_glb.KunlunGlb.from_bytes(data)",
+      "gate": "仓库自带 pytest 全量＋双探针；2026-12-06 冒烟 20/20 通过，错序匣被正确拒收",
+      "adapter": "adapters/kunlun-3d-glb/module.yaml"
+    },
+    {
+      "module": "wengcheng-sandbox",
+      "type": "tool",
+      "source": "https://github.com/tanbopiao/wengcheng-sandbox",
+      "pinned_commit": "c0ff5ee49fc1",
+      "license": "MIT",
+      "capability": "受限子进程执行模型生成代码：时限/内存限额＋默认禁网，只放行结构化结果",
+      "entry": "wengcheng_sandbox.run_snippet(code, SandboxPolicy(...))",
+      "gate": "仓库自带 tests/ 全量＋双探针；2026-12-06 冒烟通过（正常片段 ok，死循环被 timeout 拦截）",
+      "adapter": "adapters/wengcheng-sandbox/module.yaml"
+    }
+  ]
+}
