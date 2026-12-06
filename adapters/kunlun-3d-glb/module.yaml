@@ -1,0 +1,20 @@
+# 万能契约协议 适配器 v0.1 · 数据型
+module: kunlun-3d-glb
+type: data            # 能查的
+source: https://github.com/tanbopiao/kunlun-3d-glb
+license: MIT（LICENSE 文件已核对，2026-12-06）
+pinned_commit: 92d52ca6f9c5（2026-12-06 钉死，升级视为新版本重新过门）
+capability:
+  does: GLB（glTF 二进制）容器内核——验匣（魔数/总长/对齐/次序）、造册（结构清点＋包围盒）、神识肉身分卷提取、重封装、SHA-256 摘要
+  not_does: 不做几何处理与渲染，只管容器层
+  boundary: 纯标准库，不合制输入一律 GlbFormatError 拒收
+contract:
+  entry: kunlun_glb.KunlunGlb.from_bytes(data) → .stats() / .gltf / .bin / .digest() / build()
+  input: GLB 字节流
+  output: 结构清点字典 / JSON 块 / BIN 块 / 摘要
+  errors: GlbFormatError（不合制）
+gate:
+  method: 仓库自带 pytest 全量＋双探针（合制匣通过验匣；错序匣被拒）
+  smoke_2026-12-06: 20/20 测试通过；合制匣验匣通过（摘要 e7f8ed27…）；错序探针被 GlbFormatError 正确拒收
+
+registry: 入列 2026-12-06（用户把关授权，登记于 tanbopiao/unijoint registry/modules.json）

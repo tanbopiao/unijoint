@@ -1,0 +1,20 @@
+# 万能契约协议 适配器 v0.1 · 知识型
+module: awesome-agent-memory
+type: knowledge       # 能读的
+source: https://github.com/tanbopiao/Awesome-Agent-Memory
+license: Apache-2.0（LICENSE 文件已核对，2026-12-06）
+pinned_commit: d6ba0a23a4e6（2026-12-06 钉死，升级视为新版本重新过门）
+capability:
+  does: 智能体记忆领域策展地图——系统、基准、教程、综述、论文（开源可复现优先排序）
+  not_does: 不含可执行记忆系统本体，只含索引与出处
+  boundary: 上游（TeleAI-UAGI）持续更新，本仓为镜像收编位
+contract:
+  entry: README.md 结构化索引（章节锚点＋表格条目）
+  input: 查询意图（如「选记忆评测基准」）
+  output: 对应章节条目清单（含原文链接）
+  errors: 章节缺失或链接失效时降级为整册目录
+gate:
+  method: 章节锚点完整性（标题可解析）＋条目计数
+  smoke_2026-12-06: 71 个章节解析成功，Start Here/Products/Benchmarks 等锚点在位
+
+registry: 入列 2026-12-06（用户把关授权，登记于 tanbopiao/unijoint registry/modules.json）

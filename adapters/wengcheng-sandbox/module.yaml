@@ -1,0 +1,20 @@
+# 万能契约协议 适配器 v0.1 · 工具型
+module: wengcheng-sandbox
+type: tool            # 能跑的
+source: https://github.com/tanbopiao/wengcheng-sandbox
+license: MIT（LICENSE 文件已核对，2026-12-06）
+pinned_commit: c0ff5ee49fc1（2026-12-06 钉死，升级视为新版本重新过门）
+capability:
+  does: 把模型生成的代码关进受限子进程执行：时限/内存限额＋默认禁网，只放行结构化结果
+  not_does: 不承诺对抗蓄意恶意代码的强安全边界（README 边界声明原文）
+  boundary: 生产对抗级隔离需配合容器/VM 级沙箱
+contract:
+  entry: wengcheng_sandbox.run_snippet(code, SandboxPolicy(timeout_s, memory_mb, output_cap, allow_network))
+  input: 代码字符串＋策略参数
+  output: RunResult{ok, exit_code, stdout, stderr, duration_s, reason}，to_dict() 可序列化
+  errors: reason 取值 timeout / memory / error
+gate:
+  method: 仓库自带 tests/ 全量通过＋双探针（正常片段 ok=True；死循环片段被 timeout 拦截）
+  smoke_2026-12-06: 双探针通过（hello 输出正确；死循环 2s 被断）
+
+registry: 入列 2026-12-06（用户把关授权，登记于 tanbopiao/unijoint registry/modules.json）
