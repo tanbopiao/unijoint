@@ -1,5 +1,9 @@
 # 獬豸 · unijoint（万能契约协议）
 
+<p align="center">
+  <img src="mascot/readme-hero.png" alt="獬豸 · unijoint 吉祥物" width="640">
+</p>
+
 万能契约协议（unijoint）开源发布线的官方仓库。当前处于发布前素材归档阶段，正式代码与规范将按发布计划陆续入库。
 
 ## 吉祥物：獬豸
@@ -15,6 +19,8 @@
 | `mascot/clay-i2i-wave-final.png` | 衍生稿二：木栅栏后挥手 |
 | `mascot/clay-i2i-guard-final.png` | 衍生稿三：木栅栏后举手守门 |
 | `mascot/clay-stickers-i2i-final.png` | 衍生稿四：表情包九宫格（九种表情） |
+| `mascot/readme-hero.png` | README 头图（科技场景版） |
+| `mascot/readme-hero-alt.png` | 头图备选（暗色场景版） |
 
 所有图像均为 AI 生成素材，以基准图为关键帧经图生图（Qwen-Image-Edit）演化，形象一致性经人工目检确认。
 
