@@ -14,7 +14,7 @@
 
 | 文件 | 说明 |
 | --- | --- |
-| `mascot/baseline-clay-final.png` | 唯一定妆基准图（软萌黏土风，坐姿微笑） |
+| `mascot/baseline-clay-final.png` | 定妆基准图（软萌黏土风，坐姿微笑） |
 | `mascot/clay-i2i-derivative-1.png` | 衍生稿一：站立挥手正面 |
 | `mascot/clay-i2i-wave-final.png` | 衍生稿二：木栅栏后挥手 |
 | `mascot/clay-i2i-guard-final.png` | 衍生稿三：木栅栏后举手守门 |
@@ -40,3 +40,7 @@
 
 - 形象基准一经锁定，后续衍生只变化姿势、表情、场景与构图，不改动体型比例、配色、五官与独角形状。
 - 本仓库内容以仓库内文件为准；正式发布节奏见项目发布计划。
+
+## 联系与售后
+
+问题反馈与售后联系邮箱：195162494@qq.com
