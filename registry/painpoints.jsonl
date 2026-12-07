@@ -1,0 +1,12 @@
+{"repo": "agent-eval-engine", "date": "2026-12-07", "pain": "无顶层 Python 包（根级单文件），adopt 无法定位入口；需适配器工厂起草包壳", "action": "适配器工厂立项"}
+{"repo": "sizheng", "date": "2026-12-07", "pain": "src 布局无顶层包，adopt 无法定位入口；测试 1 项全绿", "action": "适配器工厂立项"}
+{"repo": "hengzhen", "date": "2026-12-07", "pain": "测试依赖 numpy/pyarrow 未随仓声明安装方式，验证门被拒", "action": "补依赖声明或零依赖改造"}
+{"repo": "constraint-runtime", "date": "2026-12-07", "pain": "tests/ 目录无 test_*.py（仅 regression.md），验证门拒绝无测试模块", "action": "补测试"}
+{"repo": "wenyuan", "date": "2026-12-07", "pain": "无测试目录，验证门拒绝", "action": "补测试"}
+{"repo": "pisha", "date": "2026-12-07", "pain": "无测试目录，验证门拒绝", "action": "补测试"}
+{"repo": "tanze", "date": "2026-12-07", "pain": "无测试目录，验证门拒绝", "action": "补测试"}
+{"repo": "pialuo", "date": "2026-12-07", "pain": "无测试目录，验证门拒绝", "action": "补测试"}
+{"repo": "wengu", "date": "2026-12-07", "pain": "无测试目录，验证门拒绝", "action": "补测试"}
+{"repo": "jieyu", "date": "2026-12-07", "pain": "tests 在 test/ 目录（非 tests/），门扫描未命中；19 项测试待门扫描兼容", "action": "门扫描路径兼容或目录规整"}
+{"repo": "taiyi-aios", "date": "2026-12-07", "pain": "core/ 顶层包可收编，6 项测试待试跑", "action": "下一批收编"}
+{"repo": "sop-retrieval-mcp", "date": "2026-12-07", "pain": "测试依赖外部 mcp 包，非零依赖", "action": "依赖声明后收编"}

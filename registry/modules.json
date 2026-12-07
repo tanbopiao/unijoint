@@ -1,6 +1,6 @@
 {
   "schema": "unijoint-registry/v0.1",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "万能契约协议模块库。每个模块版本钉死，升级视为新版本重新过门。许可证逐仓核对后入列。",
   "modules": [
     {
@@ -35,6 +35,28 @@
       "entry": "wengcheng_sandbox.run_snippet(code, SandboxPolicy(...))",
       "gate": "仓库自带 tests/ 全量＋双探针；2026-12-06 冒烟通过（正常片段 ok，死循环被 timeout 拦截）",
       "adapter": "adapters/wengcheng-sandbox/module.yaml"
+    },
+    {
+      "module": "xiantian-daoshu",
+      "type": "tool",
+      "source": "https://github.com/tanbopiao/xiantian-daoshu",
+      "pinned_commit": "8531eb45817f",
+      "license": "见仓库 LICENSE（2026-12-07 核对）",
+      "capability": "先天道枢 · 元极恒一算子阵：十层二十七宿，真值—因果—进化三域可运行引擎（27 算子＋四条铁律＋Merkle 主链）",
+      "entry": "xiantian.run_pipeline / seat_table / MerkleDAG",
+      "gate": "仓库自带 pytest 全量 12/12 ＋ 契约冒烟探针；2026-12-07 过门，指纹 571f43c3bc1af8b6",
+      "adapter": "adapters/xiantian-daoshu/module.yaml"
+    },
+    {
+      "module": "baize-entry",
+      "type": "tool",
+      "source": "https://github.com/tanbopiao/baize-entry",
+      "pinned_commit": "6cc0f686576a",
+      "license": "见仓库 LICENSE（2026-12-07 核对）",
+      "capability": "白泽 · 可查证的知识入口：多路检索、观点聚类、逐条结论挂接来源、分歧并排、可信度分级、追问留痕",
+      "entry": "baize.pipeline.BaizeEngine / parse.parse_question",
+      "gate": "仓库自带 pytest 全量 27/27 ＋ 契约冒烟探针；2026-12-07 过门，指纹 63e2db43ba6b7c42",
+      "adapter": "adapters/baize-entry/module.yaml"
     }
   ]
 }

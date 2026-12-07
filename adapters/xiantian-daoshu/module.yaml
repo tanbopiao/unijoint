@@ -1,0 +1,20 @@
+# 万能契约协议 适配器 v0.1 · 工具型（适配器工厂起草 2026-12-07）
+module: xiantian-daoshu
+type: tool
+source: https://github.com/tanbopiao/xiantian-daoshu
+license: 见仓库 LICENSE（2026-12-07 核对）
+pinned_commit: 8531eb45817f（2026-12-07 钉死，升级视为新版本重新过门）
+capability:
+  does: 先天道枢 · 元极恒一算子阵——十层二十七宿，真值—因果—进化三域可运行引擎（27 算子＋四条铁律＋Merkle 主链）
+  not_does: 不做对外网络访问；契约层只放行受限代码执行
+  boundary: 纯标准库零依赖；契约接口见 sandbox_contract.py
+contract:
+  entry: xiantian.run_pipeline / seat_table / MerkleDAG / Ctx
+  input: 管道配置与记录
+  output: 结构化结果
+  errors: 契约层 RunResult(ok=False)
+gate:
+  method: 仓库自带 pytest 全量＋契约冒烟探针（受限运行 6*7=42 通过；死循环 5 秒被拦截）
+  smoke_2026-12-07: 12/12 测试通过；探针 pass；指纹 571f43c3bc1af8b6
+
+registry: 入列 2026-12-07（用户令「把所有能适配的仓库都适配」，登记于 tanbopiao/unijoint registry/modules.json）

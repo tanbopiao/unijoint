@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: unijoint
+Version: 0.0.1
+Summary: Turn any GitHub repo into a skill for your AI assistant - no author cooperation needed
+License: Apache-2.0
+Requires-Python: >=3.9
+Requires-Dist: pytest>=7

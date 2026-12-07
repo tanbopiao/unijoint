@@ -1,0 +1,2 @@
+[console_scripts]
+unijoint = unijoint.cli:main

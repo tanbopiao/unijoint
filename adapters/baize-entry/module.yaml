@@ -1,0 +1,20 @@
+# 万能契约协议 适配器 v0.1 · 工具型（适配器工厂起草 2026-12-07）
+module: baize-entry
+type: tool
+source: https://github.com/tanbopiao/baize-entry
+license: 见仓库 LICENSE（2026-12-07 核对）
+pinned_commit: 6cc0f686576a（2026-12-07 钉死，升级视为新版本重新过门）
+capability:
+  does: 白泽 · 可查证的知识入口——多路检索、观点聚类、逐条结论挂接来源、分歧并排、可信度分级、追问留痕
+  not_does: 不做对外网络访问；契约层只放行受限代码执行
+  boundary: 纯标准库零依赖；契约接口见 sandbox_contract.py
+contract:
+  entry: baize.pipeline.BaizeEngine / baize.parse.parse_question / baize.models.Evidence
+  input: 问题文本
+  output: 带证据链的结构化答案
+  errors: 契约层 RunResult(ok=False)
+gate:
+  method: 仓库自带 pytest 全量＋契约冒烟探针（受限运行回显通过）
+  smoke_2026-12-07: 27/27 测试通过；探针 pass；指纹 63e2db43ba6b7c42
+
+registry: 入列 2026-12-07（用户令「把所有能适配的仓库都适配」，登记于 tanbopiao/unijoint registry/modules.json）
