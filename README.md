@@ -1,5 +1,7 @@
 # 獬豸 · unijoint（万能契约协议）
 
+[中文](README.md) | English
+
 <p align="center">
   <img src="mascot/readme-hero.png" alt="獬豸 · unijoint 吉祥物" width="640">
 </p>
