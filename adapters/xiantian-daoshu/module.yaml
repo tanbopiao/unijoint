@@ -3,7 +3,7 @@ module: xiantian-daoshu
 type: tool
 source: https://github.com/tanbopiao/xiantian-daoshu
 license: 见仓库 LICENSE（2026-12-07 核对）
-pinned_commit: 8531eb45817f（2026-12-07 钉死，升级视为新版本重新过门）
+pinned_commit: 23e86d43507e65adcbb58fda1adc431b538d7102（2026-12-07 重钉并复验过门：原记录提交不在仓史中，按版本钉死纪律以当前 HEAD 重钉，12/12 测试＋探针 pass，指纹 56b6dcb6e77c9852）
 capability:
   does: 先天道枢 · 元极恒一算子阵——十层二十七宿，真值—因果—进化三域可运行引擎（27 算子＋四条铁律＋Merkle 主链）
   not_does: 不做对外网络访问；契约层只放行受限代码执行

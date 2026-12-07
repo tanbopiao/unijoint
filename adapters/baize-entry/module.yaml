@@ -3,7 +3,7 @@ module: baize-entry
 type: tool
 source: https://github.com/tanbopiao/baize-entry
 license: 见仓库 LICENSE（2026-12-07 核对）
-pinned_commit: 6cc0f686576a（2026-12-07 钉死，升级视为新版本重新过门）
+pinned_commit: e3ff2812f27ad7598b75490a59d961f839dae1ff（2026-12-07 重钉并复验过门：原记录提交不在仓史中，按版本钉死纪律以当前 HEAD 重钉，27/27 测试＋探针 pass，指纹 96dcd12099a9265d）
 capability:
   does: 白泽 · 可查证的知识入口——多路检索、观点聚类、逐条结论挂接来源、分歧并排、可信度分级、追问留痕
   not_does: 不做对外网络访问；契约层只放行受限代码执行
