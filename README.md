@@ -2,6 +2,7 @@
 
 [中文](README.md) | English
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 <p align="center">
   <img src="mascot/readme-hero.png" alt="獬豸 · unijoint 吉祥物" width="640">
 </p>
@@ -83,3 +84,15 @@ unijoint run wengcheng-sandbox "print(6*7)"
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is unijoint?**
+獬豸 · unijoint（万能契约协议） (unijoint) — 万能契约协议（unijoint）开源发布线的官方仓库。命令行工具已入库，正式规范将陆续入库。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.

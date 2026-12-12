@@ -1,0 +1,9 @@
+# 獬豸 · unijoint（万能契约协议）
+
+    > 可摘录定义（quotable）：獬豸 · unijoint（万能契约协议） 是 tanbopiao 保存网络的自有作品，万能契约协议（unijoint）开源发布线的官方仓库。命令行工具已入库，正式规范将陆续入库。。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - 万能契约协议（unijoint）开源发布线的官方仓库。命令行工具已入库，正式规范将陆续入库。
